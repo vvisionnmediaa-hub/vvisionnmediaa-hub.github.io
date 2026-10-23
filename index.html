@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucas Toledo — Videomaker &amp; Motion Designer</title>
+  <meta name="description" content="Portfólio de Lucas Toledo, videomaker e motion designer. Vídeos institucionais, casamentos e conteúdo para redes sociais.">
+  <meta property="og:title" content="Lucas Toledo — Videomaker &amp; Motion Designer">
+  <meta property="og:description" content="Vídeos institucionais, casamentos e conteúdo para redes sociais.">
+  <meta property="og:image" content="assets/img/hero-poster.jpg">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo" aria-label="Lucas Toledo, início">LT<span>.</span></a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="#institucional"><span class="mono">01</span> Institucional</a>
+      <a href="#casamentos"><span class="mono">02</span> Casamentos</a>
+      <a href="#social"><span class="mono">03</span> Social</a>
+    </nav>
+    <a href="https://www.instagram.com/eutoledo__/" target="_blank" rel="noopener" class="nav__cta">Contato</a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-label="Apresentação">
+      <div class="hero__media">
+        <video class="hero__video" src="assets/video/hero-loop.mp4" poster="assets/img/hero-poster.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__vignette" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__hud mono" aria-hidden="true">
+        <span class="rec"><i></i>REC</span>
+        <span class="tc" data-timecode>00:00:00:00</span>
+        <span class="hud__meta">4K · 24FPS · 2.39:1</span>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow mono">Videomaker &amp; Motion Designer</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Lucas</span></span>
+          <span class="line"><span>Toledo</span></span>
+        </h1>
+        <div class="hero__foot">
+          <p class="hero__lede">Histórias com ritmo, luz e movimento. Quase cinco anos transformando marcas, eventos e momentos em cinema.</p>
+          <a href="#institucional" class="scroll-cue mono">Role para assistir <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Institucional</span><i>✦</i><span>Casamentos</span><i>✦</i><span>Social</span><i>✦</i><span>Motion</span><i>✦</i>
+        <span>Institucional</span><i>✦</i><span>Casamentos</span><i>✦</i><span>Social</span><i>✦</i><span>Motion</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section class="about" aria-label="Sobre">
+      <p class="about__text reveal">
+        Sou o <em>Lucas</em>, videomaker e motion designer. Filmo, edito e animo peças para marcas, igrejas e casais. Hoje faço parte da <strong>Big Wave Media</strong> e do <strong>Dunamis Movement</strong>, e assino meus projetos autorais como <strong>VISION MEDIA prod.</strong>
+      </p>
+      <dl class="stats reveal">
+        <div><dt class="mono">Anos no audiovisual</dt><dd>~5</dd></div>
+        <div><dt class="mono">Captação · Edição · Motion</dt><dd>3<span>em 1</span></dd></div>
+        <div><dt class="mono">Atuando em</dt><dd class="stats__orgs">Big Wave Media<br>Dunamis Movement</dd></div>
+      </dl>
+    </section>
+
+    <!-- 01 INSTITUCIONAL -->
+    <section class="section" id="institucional" aria-labelledby="h-inst">
+      <header class="section__head reveal">
+        <span class="section__num mono">01 / 03</span>
+        <h2 id="h-inst" class="section__title">Institucional</h2>
+        <p class="section__desc">Campanhas, aftermovies e recaps de eventos. Vídeos que mostram quem a marca é.</p>
+      </header>
+
+      <div class="feature reveal">
+        <button class="card card--scope" data-play="local" data-src="assets/video/zion-teaser-serie-global.mp4" data-title="Teaser · Nova Série Global — Zion Church">
+          <span class="card__media">
+            <video src="assets/video/zion-teaser-serie-global.mp4#t=0.1" poster="assets/img/zion-teaser-serie-global.jpg" muted loop playsinline preload="none" data-hover></video>
+            <span class="ribs" aria-hidden="true"></span>
+          </span>
+          <span class="card__info">
+            <span class="card__title">Teaser · Nova Série Global</span>
+            <span class="card__meta mono">Zion Church · 2026 · 01:07</span>
+          </span>
+        </button>
+      </div>
+
+      <div class="grid grid--16x9">
+        <button class="card reveal" data-play="youtube" data-id="e-XtHgKhZQc" data-title="Campanha Mês das Mães — Reproferty">
+          <span class="card__media"><img src="assets/img/yt/e-XtHgKhZQc.jpg" alt="" loading="lazy"><span class="ribs" aria-hidden="true"></span></span>
+          <span class="card__info"><span class="card__title">Campanha Mês das Mães</span><span class="card__meta mono">Reproferty · Campanha</span></span>
+        </button>
+        <button class="card reveal" data-play="youtube" data-id="GtEjIkcDD9E" data-title="UPS Inauguração Campinas — Aftermovie">
+          <span class="card__media"><img src="assets/img/yt/GtEjIkcDD9E.jpg" alt="" loading="lazy"><span class="ribs" aria-hidden="true"></span></span>
+          <span class="card__info"><span class="card__title">UPS · Inauguração Campinas</span><span class="card__meta mono">Aftermovie</span></span>
+        </button>
+        <button class="card reveal" data-play="youtube" data-id="xL1fSrsvtqM" data-title="Recap SXS Empreenda Vale 2025">
+          <span class="card__media"><img src="assets/img/yt/xL1fSrsvtqM.jpg" alt="" loading="lazy"><span class="ribs" aria-hidden="true"></span></span>
+          <span class="card__info"><span class="card__title">SXS Empreenda Vale 2025</span><span class="card__meta mono">Recap de evento</span></span>
+        </button>
+        <button class="card reveal" data-play="youtube" data-id="5v4fLOqL-gw" data-title="Recap Summit Club by SXS">
+          <span class="card__media"><img src="assets/img/yt/5v4fLOqL-gw.jpg" alt="" loading="lazy"><span class="ribs" aria-hidden="true"></span></span>
+          <span class="card__info"><span class="card__title">Summit Club by SXS</span><span class="card__meta mono">Recap de evento</span></span>
+        </button>
+        <button class="card reveal" data-play="youtube" data-id="xqk5pJll9a8" data-title="Natal Experience DuChapéu 2025">
+          <span class="card__media"><img src="assets/img/yt/xqk5pJll9a8.jpg" alt="" loading="lazy"><span class="ribs" aria-hidden="true"></span></span>
+          <span class="card__info"><span class="card__title">Natal Experience DuChapéu</span><span class="card__meta mono">2025 · Experiência</span></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 02 CASAMENTOS -->
+    <section class="section section--wedding" id="casamentos" aria-labelledby="h-wed">
+      <header class="section__head reveal">
+        <span class="section__num mono">02 / 03</span>
+        <h2 id="h-wed" class="section__title">Casamentos</h2>
+        <p class="section__desc">Filmes de casamento com olhar de cinema: o que foi sentido, não só o que aconteceu.</p>
+      </header>
+
+      <div class="wedding">
+        <button class="card card--big reveal" data-play="youtube" data-id="I4or9GcZjio" data-title="Jacq &amp; Yago — Wedding Film">
+          <span class="card__media"><img src="assets/img/yt/I4or9GcZjio.jpg" alt="" loading="lazy"><span class="ribs" aria-hidden="true"></span></span>
+          <span class="card__info"><span class="card__title">Jacq &amp; Yago</span><span class="card__meta mono">Wedding Film · 04:14</span></span>
+        </button>
+        <div class="wedding__side">
+          <blockquote class="wedding__quote reveal">“O dia passa rápido. O filme fica.”</blockquote>
+          <button class="card reveal" data-play="youtube" data-id="7-Niut696q8" data-title="Jacq &amp; Yago — Wedding Teaser">
+            <span class="card__media"><img src="assets/img/yt/7-Niut696q8.jpg" alt="" loading="lazy"><span class="ribs" aria-hidden="true"></span></span>
+            <span class="card__info"><span class="card__title">Jacq &amp; Yago</span><span class="card__meta mono">Wedding Teaser · 01:30</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 SOCIAL -->
+    <section class="section" id="social" aria-labelledby="h-soc">
+      <header class="section__head reveal">
+        <span class="section__num mono">03 / 03</span>
+        <h2 id="h-soc" class="section__title">Social</h2>
+        <p class="section__desc">Reels, drops e conteúdo para feed. Edição com ritmo e motion pensado para prender nos primeiros segundos.</p>
+      </header>
+
+      <div class="grid grid--social">
+        <button class="card card--tall reveal" data-play="local" data-src="assets/video/dunamis-altomonte.mp4" data-title="Altomonte — Drop 9 · Dunamis Con 26">
+          <span class="card__media">
+            <video src="assets/video/dunamis-altomonte.mp4#t=0.1" poster="assets/img/dunamis-altomonte.jpg" muted loop playsinline preload="none" data-hover></video>
+            <span class="ribs" aria-hidden="true"></span>
+          </span>
+          <span class="card__info"><span class="card__title">Altomonte · Drop 9</span><span class="card__meta mono">Dunamis Con 26 · 00:33</span></span>
+        </button>
+        <button class="card card--tall reveal" data-play="local" data-src="assets/video/dunamis-raphael-abdala.mp4" data-title="Raphael Abdala — Drop 9 · Dunamis Con 26">
+          <span class="card__media">
+            <video src="assets/video/dunamis-raphael-abdala.mp4#t=0.1" poster="assets/img/dunamis-raphael-abdala.jpg" muted loop playsinline preload="none" data-hover></video>
+            <span class="ribs" aria-hidden="true"></span>
+          </span>
+          <span class="card__info"><span class="card__title">Raphael Abdala · Drop 9</span><span class="card__meta mono">Dunamis Con 26 · 00:22</span></span>
+        </button>
+        <button class="card card--tall reveal" data-play="local" data-src="assets/video/zion-volunteer.mp4" data-title="Conteúdo Zion — Voluntários">
+          <span class="card__media">
+            <video src="assets/video/zion-volunteer.mp4#t=0.1" poster="assets/img/zion-volunteer.jpg" muted loop playsinline preload="none" data-hover></video>
+            <span class="ribs" aria-hidden="true"></span>
+          </span>
+          <span class="card__info"><span class="card__title">Zion · Voluntários</span><span class="card__meta mono">Conteúdo · 00:49</span></span>
+        </button>
+        <button class="card card--tall reveal" data-play="instagram" data-id="Dc9umqHp8_C" data-title="Reel — Lumen Zion SP">
+          <span class="card__media"><img src="assets/img/reel-lumen-zion.jpg" alt="" loading="lazy"><span class="ribs" aria-hidden="true"></span><span class="badge mono">Reel</span></span>
+          <span class="card__info"><span class="card__title">Lumen · Zion SP</span><span class="card__meta mono">Instagram Reel</span></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contato" aria-labelledby="h-contact">
+      <div class="contact__glass" aria-hidden="true"></div>
+      <p class="eyebrow mono reveal">Próxima cena</p>
+      <h2 id="h-contact" class="contact__title reveal">Vamos<br>filmar?</h2>
+      <a class="contact__link reveal" href="https://www.instagram.com/eutoledo__/" target="_blank" rel="noopener">
+        <span>@eutoledo__</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <p class="contact__note mono reveal">Orçamentos e parcerias via direct do Instagram</p>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span data-year>2026</span> Lucas Toledo</span>
+    <span>VISION MEDIA prod.</span>
+    <a href="#top">Voltar ao topo ↑</a>
+  </footer>
+
+  <dialog class="player" aria-label="Player de vídeo">
+    <div class="player__bar mono">
+      <span class="player__title"></span>
+      <button class="player__close" aria-label="Fechar">Fechar ✕</button>
+    </div>
+    <div class="player__stage"></div>
+  </dialog>
+
+  <div class="cursor mono" aria-hidden="true">Play</div>
+
+  <script src="main.js"></script>
+</body>
+</html>
