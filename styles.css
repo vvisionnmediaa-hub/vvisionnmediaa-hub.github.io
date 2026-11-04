@@ -364,9 +364,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .card--scope .card__media { aspect-ratio: 3 / 1; }
 
 .grid { display: grid; gap: clamp(28px, 3vw, 44px) clamp(16px, 2vw, 28px); }
-.grid--16x9 { grid-template-columns: repeat(6, 1fr); }
-.grid--16x9 > :nth-child(-n+2) { grid-column: span 3; }
-.grid--16x9 > :nth-child(n+3) { grid-column: span 2; }
+.grid--16x9 { grid-template-columns: repeat(3, 1fr); }
 
 .grid--social { grid-template-columns: repeat(4, 1fr); }
 .card--tall .card__media { aspect-ratio: 4 / 5; }
@@ -511,8 +509,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @media (max-width: 900px) {
   .nav__links { display: none; }
   .grid--16x9 { grid-template-columns: 1fr 1fr; }
-  .grid--16x9 > :nth-child(n) { grid-column: span 1; }
-  .grid--16x9 > :first-child { grid-column: span 2; }
   .grid--social { grid-template-columns: 1fr 1fr; }
   .wedding { grid-template-columns: 1fr; }
   .section__head { grid-template-columns: 1fr; grid-template-areas: "num" "title" "desc"; }
@@ -520,7 +516,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 @media (max-width: 560px) {
   .grid--16x9 { grid-template-columns: 1fr; }
-  .grid--16x9 > :first-child { grid-column: span 1; }
   .grid--social { gap: 24px 12px; }
   .grid--social .card__info { flex-direction: column; gap: 4px; }
   .card--scope .card__media { aspect-ratio: 2 / 1; }
